@@ -1,0 +1,10 @@
+indicator_id,indicator_code,indicator_name
+1,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)"
+2,SH.DYN.MORT,"Mortality rate, under-5 (per 1,000 live births)"
+3,SH.STA.MMRT,"Maternal mortality ratio (per 100,000 live births)"
+4,SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP)
+5,SH.MED.PHYS.ZS,"Physicians (per 1,000 people)"
+6,SH.IMM.IDPT,"Immunization, DPT (% of children ages 12-23 months)"
+7,SP.POP.TOTL,"Population, total"
+8,SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)"
+9,NY.GDP.PCAP.CD,GDP per capita (current US$)

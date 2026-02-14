@@ -1,0 +1,218 @@
+country_id,iso2,iso3,country_name,region,income_group
+1,AW,ABW,Aruba,Latin America & Caribbean ,High income
+2,AF,AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income
+3,AO,AGO,Angola,Sub-Saharan Africa ,Lower middle income
+4,AL,ALB,Albania,Europe & Central Asia,Upper middle income
+5,AD,AND,Andorra,Europe & Central Asia,High income
+6,AE,ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income
+7,AR,ARG,Argentina,Latin America & Caribbean ,Upper middle income
+8,AM,ARM,Armenia,Europe & Central Asia,Upper middle income
+9,AS,ASM,American Samoa,East Asia & Pacific,High income
+10,AG,ATG,Antigua and Barbuda,Latin America & Caribbean ,High income
+11,AU,AUS,Australia,East Asia & Pacific,High income
+12,AT,AUT,Austria,Europe & Central Asia,High income
+13,AZ,AZE,Azerbaijan,Europe & Central Asia,Upper middle income
+14,BI,BDI,Burundi,Sub-Saharan Africa ,Low income
+15,BE,BEL,Belgium,Europe & Central Asia,High income
+16,BJ,BEN,Benin,Sub-Saharan Africa ,Lower middle income
+17,BF,BFA,Burkina Faso,Sub-Saharan Africa ,Low income
+18,BD,BGD,Bangladesh,South Asia,Lower middle income
+19,BG,BGR,Bulgaria,Europe & Central Asia,High income
+20,BH,BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income
+21,BS,BHS,"Bahamas, The",Latin America & Caribbean ,High income
+22,BA,BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income
+23,BY,BLR,Belarus,Europe & Central Asia,Upper middle income
+24,BZ,BLZ,Belize,Latin America & Caribbean ,Upper middle income
+25,BM,BMU,Bermuda,North America,High income
+26,BO,BOL,Bolivia,Latin America & Caribbean ,Lower middle income
+27,BR,BRA,Brazil,Latin America & Caribbean ,Upper middle income
+28,BB,BRB,Barbados,Latin America & Caribbean ,High income
+29,BN,BRN,Brunei Darussalam,East Asia & Pacific,High income
+30,BT,BTN,Bhutan,South Asia,Lower middle income
+31,BW,BWA,Botswana,Sub-Saharan Africa ,Upper middle income
+32,CF,CAF,Central African Republic,Sub-Saharan Africa ,Low income
+33,CA,CAN,Canada,North America,High income
+34,CH,CHE,Switzerland,Europe & Central Asia,High income
+35,JG,CHI,Channel Islands,Europe & Central Asia,High income
+36,CL,CHL,Chile,Latin America & Caribbean ,High income
+37,CN,CHN,China,East Asia & Pacific,Upper middle income
+38,CI,CIV,Cote d'Ivoire,Sub-Saharan Africa ,Lower middle income
+39,CM,CMR,Cameroon,Sub-Saharan Africa ,Lower middle income
+40,CD,COD,"Congo, Dem. Rep.",Sub-Saharan Africa ,Low income
+41,CG,COG,"Congo, Rep.",Sub-Saharan Africa ,Lower middle income
+42,CO,COL,Colombia,Latin America & Caribbean ,Upper middle income
+43,KM,COM,Comoros,Sub-Saharan Africa ,Lower middle income
+44,CV,CPV,Cabo Verde,Sub-Saharan Africa ,Upper middle income
+45,CR,CRI,Costa Rica,Latin America & Caribbean ,High income
+46,CU,CUB,Cuba,Latin America & Caribbean ,Upper middle income
+47,CW,CUW,Curacao,Latin America & Caribbean ,High income
+48,KY,CYM,Cayman Islands,Latin America & Caribbean ,High income
+49,CY,CYP,Cyprus,Europe & Central Asia,High income
+50,CZ,CZE,Czechia,Europe & Central Asia,High income
+51,DE,DEU,Germany,Europe & Central Asia,High income
+52,DJ,DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+53,DM,DMA,Dominica,Latin America & Caribbean ,Upper middle income
+54,DK,DNK,Denmark,Europe & Central Asia,High income
+55,DO,DOM,Dominican Republic,Latin America & Caribbean ,Upper middle income
+56,DZ,DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+57,EC,ECU,Ecuador,Latin America & Caribbean ,Upper middle income
+58,EG,EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+59,ER,ERI,Eritrea,Sub-Saharan Africa ,Low income
+60,ES,ESP,Spain,Europe & Central Asia,High income
+61,EE,EST,Estonia,Europe & Central Asia,High income
+62,ET,ETH,Ethiopia,Sub-Saharan Africa ,Not classified
+63,FI,FIN,Finland,Europe & Central Asia,High income
+64,FJ,FJI,Fiji,East Asia & Pacific,Upper middle income
+65,FR,FRA,France,Europe & Central Asia,High income
+66,FO,FRO,Faroe Islands,Europe & Central Asia,High income
+67,FM,FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income
+68,GA,GAB,Gabon,Sub-Saharan Africa ,Upper middle income
+69,GB,GBR,United Kingdom,Europe & Central Asia,High income
+70,GE,GEO,Georgia,Europe & Central Asia,Upper middle income
+71,GH,GHA,Ghana,Sub-Saharan Africa ,Lower middle income
+72,GI,GIB,Gibraltar,Europe & Central Asia,High income
+73,GN,GIN,Guinea,Sub-Saharan Africa ,Lower middle income
+74,GM,GMB,"Gambia, The",Sub-Saharan Africa ,Low income
+75,GW,GNB,Guinea-Bissau,Sub-Saharan Africa ,Low income
+76,GQ,GNQ,Equatorial Guinea,Sub-Saharan Africa ,Upper middle income
+77,GR,GRC,Greece,Europe & Central Asia,High income
+78,GD,GRD,Grenada,Latin America & Caribbean ,Upper middle income
+79,GL,GRL,Greenland,Europe & Central Asia,High income
+80,GT,GTM,Guatemala,Latin America & Caribbean ,Upper middle income
+81,GU,GUM,Guam,East Asia & Pacific,High income
+82,GY,GUY,Guyana,Latin America & Caribbean ,High income
+83,HK,HKG,"Hong Kong SAR, China",East Asia & Pacific,High income
+84,HN,HND,Honduras,Latin America & Caribbean ,Lower middle income
+85,HR,HRV,Croatia,Europe & Central Asia,High income
+86,HT,HTI,Haiti,Latin America & Caribbean ,Lower middle income
+87,HU,HUN,Hungary,Europe & Central Asia,High income
+88,ID,IDN,Indonesia,East Asia & Pacific,Upper middle income
+89,IM,IMN,Isle of Man,Europe & Central Asia,High income
+90,IN,IND,India,South Asia,Lower middle income
+91,IE,IRL,Ireland,Europe & Central Asia,High income
+92,IR,IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+93,IQ,IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+94,IS,ISL,Iceland,Europe & Central Asia,High income
+95,IL,ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income
+96,IT,ITA,Italy,Europe & Central Asia,High income
+97,JM,JAM,Jamaica,Latin America & Caribbean ,Upper middle income
+98,JO,JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+99,JP,JPN,Japan,East Asia & Pacific,High income
+100,KZ,KAZ,Kazakhstan,Europe & Central Asia,Upper middle income
+101,KE,KEN,Kenya,Sub-Saharan Africa ,Lower middle income
+102,KG,KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income
+103,KH,KHM,Cambodia,East Asia & Pacific,Lower middle income
+104,KI,KIR,Kiribati,East Asia & Pacific,Lower middle income
+105,KN,KNA,St. Kitts and Nevis,Latin America & Caribbean ,High income
+106,KR,KOR,"Korea, Rep.",East Asia & Pacific,High income
+107,KW,KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income
+108,LA,LAO,Lao PDR,East Asia & Pacific,Lower middle income
+109,LB,LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+110,LR,LBR,Liberia,Sub-Saharan Africa ,Low income
+111,LY,LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+112,LC,LCA,St. Lucia,Latin America & Caribbean ,Upper middle income
+113,LI,LIE,Liechtenstein,Europe & Central Asia,High income
+114,LK,LKA,Sri Lanka,South Asia,Lower middle income
+115,LS,LSO,Lesotho,Sub-Saharan Africa ,Lower middle income
+116,LT,LTU,Lithuania,Europe & Central Asia,High income
+117,LU,LUX,Luxembourg,Europe & Central Asia,High income
+118,LV,LVA,Latvia,Europe & Central Asia,High income
+119,MO,MAC,"Macao SAR, China",East Asia & Pacific,High income
+120,MF,MAF,St. Martin (French part),Latin America & Caribbean ,High income
+121,MA,MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+122,MC,MCO,Monaco,Europe & Central Asia,High income
+123,MD,MDA,Moldova,Europe & Central Asia,Upper middle income
+124,MG,MDG,Madagascar,Sub-Saharan Africa ,Low income
+125,MV,MDV,Maldives,South Asia,Upper middle income
+126,MX,MEX,Mexico,Latin America & Caribbean ,Upper middle income
+127,MH,MHL,Marshall Islands,East Asia & Pacific,Upper middle income
+128,MK,MKD,North Macedonia,Europe & Central Asia,Upper middle income
+129,ML,MLI,Mali,Sub-Saharan Africa ,Low income
+130,MT,MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income
+131,MM,MMR,Myanmar,East Asia & Pacific,Lower middle income
+132,ME,MNE,Montenegro,Europe & Central Asia,Upper middle income
+133,MN,MNG,Mongolia,East Asia & Pacific,Upper middle income
+134,MP,MNP,Northern Mariana Islands,East Asia & Pacific,High income
+135,MZ,MOZ,Mozambique,Sub-Saharan Africa ,Low income
+136,MR,MRT,Mauritania,Sub-Saharan Africa ,Lower middle income
+137,MU,MUS,Mauritius,Sub-Saharan Africa ,Upper middle income
+138,MW,MWI,Malawi,Sub-Saharan Africa ,Low income
+139,MY,MYS,Malaysia,East Asia & Pacific,Upper middle income
+140,NA,NAM,Namibia,Sub-Saharan Africa ,Lower middle income
+141,NC,NCL,New Caledonia,East Asia & Pacific,High income
+142,NE,NER,Niger,Sub-Saharan Africa ,Low income
+143,NG,NGA,Nigeria,Sub-Saharan Africa ,Lower middle income
+144,NI,NIC,Nicaragua,Latin America & Caribbean ,Lower middle income
+145,NL,NLD,Netherlands,Europe & Central Asia,High income
+146,NO,NOR,Norway,Europe & Central Asia,High income
+147,NP,NPL,Nepal,South Asia,Lower middle income
+148,NR,NRU,Nauru,East Asia & Pacific,High income
+149,NZ,NZL,New Zealand,East Asia & Pacific,High income
+150,OM,OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income
+151,PK,PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+152,PA,PAN,Panama,Latin America & Caribbean ,High income
+153,PE,PER,Peru,Latin America & Caribbean ,Upper middle income
+154,PH,PHL,Philippines,East Asia & Pacific,Lower middle income
+155,PW,PLW,Palau,East Asia & Pacific,High income
+156,PG,PNG,Papua New Guinea,East Asia & Pacific,Lower middle income
+157,PL,POL,Poland,Europe & Central Asia,High income
+158,PR,PRI,Puerto Rico (US),Latin America & Caribbean ,High income
+159,KP,PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income
+160,PT,PRT,Portugal,Europe & Central Asia,High income
+161,PY,PRY,Paraguay,Latin America & Caribbean ,Upper middle income
+162,PS,PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+163,PF,PYF,French Polynesia,East Asia & Pacific,High income
+164,QA,QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income
+165,RO,ROU,Romania,Europe & Central Asia,High income
+166,RU,RUS,Russian Federation,Europe & Central Asia,High income
+167,RW,RWA,Rwanda,Sub-Saharan Africa ,Low income
+168,SA,SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income
+169,SD,SDN,Sudan,Sub-Saharan Africa ,Low income
+170,SN,SEN,Senegal,Sub-Saharan Africa ,Lower middle income
+171,SG,SGP,Singapore,East Asia & Pacific,High income
+172,SB,SLB,Solomon Islands,East Asia & Pacific,Lower middle income
+173,SL,SLE,Sierra Leone,Sub-Saharan Africa ,Low income
+174,SV,SLV,El Salvador,Latin America & Caribbean ,Upper middle income
+175,SM,SMR,San Marino,Europe & Central Asia,High income
+176,SO,SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa ,Low income
+177,RS,SRB,Serbia,Europe & Central Asia,Upper middle income
+178,SS,SSD,South Sudan,Sub-Saharan Africa ,Low income
+179,ST,STP,Sao Tome and Principe,Sub-Saharan Africa ,Lower middle income
+180,SR,SUR,Suriname,Latin America & Caribbean ,Upper middle income
+181,SK,SVK,Slovak Republic,Europe & Central Asia,High income
+182,SI,SVN,Slovenia,Europe & Central Asia,High income
+183,SE,SWE,Sweden,Europe & Central Asia,High income
+184,SZ,SWZ,Eswatini,Sub-Saharan Africa ,Lower middle income
+185,SX,SXM,Sint Maarten (Dutch part),Latin America & Caribbean ,High income
+186,SC,SYC,Seychelles,Sub-Saharan Africa ,High income
+187,SY,SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income
+188,TC,TCA,Turks and Caicos Islands,Latin America & Caribbean ,High income
+189,TD,TCD,Chad,Sub-Saharan Africa ,Low income
+190,TG,TGO,Togo,Sub-Saharan Africa ,Low income
+191,TH,THA,Thailand,East Asia & Pacific,Upper middle income
+192,TJ,TJK,Tajikistan,Europe & Central Asia,Lower middle income
+193,TM,TKM,Turkmenistan,Europe & Central Asia,Upper middle income
+194,TL,TLS,Timor-Leste,East Asia & Pacific,Lower middle income
+195,TO,TON,Tonga,East Asia & Pacific,Upper middle income
+196,TT,TTO,Trinidad and Tobago,Latin America & Caribbean ,High income
+197,TN,TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+198,TR,TUR,Turkiye,Europe & Central Asia,Upper middle income
+199,TV,TUV,Tuvalu,East Asia & Pacific,Upper middle income
+200,TZ,TZA,Tanzania,Sub-Saharan Africa ,Lower middle income
+201,UG,UGA,Uganda,Sub-Saharan Africa ,Low income
+202,UA,UKR,Ukraine,Europe & Central Asia,Upper middle income
+203,UY,URY,Uruguay,Latin America & Caribbean ,High income
+204,US,USA,United States,North America,High income
+205,UZ,UZB,Uzbekistan,Europe & Central Asia,Lower middle income
+206,VC,VCT,St. Vincent and the Grenadines,Latin America & Caribbean ,Upper middle income
+207,VE,VEN,"Venezuela, RB",Latin America & Caribbean ,Not classified
+208,VG,VGB,British Virgin Islands,Latin America & Caribbean ,High income
+209,VI,VIR,Virgin Islands (U.S.),Latin America & Caribbean ,High income
+210,VN,VNM,Viet Nam,East Asia & Pacific,Lower middle income
+211,VU,VUT,Vanuatu,East Asia & Pacific,Lower middle income
+212,WS,WSM,Samoa,East Asia & Pacific,Upper middle income
+213,XK,XKX,Kosovo,Europe & Central Asia,Upper middle income
+214,YE,YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income
+215,ZA,ZAF,South Africa,Sub-Saharan Africa ,Upper middle income
+216,ZM,ZMB,Zambia,Sub-Saharan Africa ,Lower middle income
+217,ZW,ZWE,Zimbabwe,Sub-Saharan Africa ,Lower middle income
